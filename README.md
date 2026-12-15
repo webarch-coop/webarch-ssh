@@ -385,18 +385,7 @@ The above YAML can generated using `ssh-audit -j 185.112.146.79 | jq .fingerprin
 ## discourse.webarchitects.org.uk
 SSH server fingerprints for `discourse.webarchitects.org.uk` at `81.95.52.92`:
 ```yml
--   hash: 4G44F377gR/26bQthk7DdCZCxOHNpe7Q+8s2mlzr1PU
-    hash_alg: SHA256
-    hostkey: ssh-ed25519
--   hash: 66:48:42:dd:36:24:86:ac:fa:78:ef:73:bf:34:91:9e
-    hash_alg: MD5
-    hostkey: ssh-ed25519
--   hash: 7cg8eTYZDZKM/gmkPWs2XjnQX6EfqRrXSB3TJkTXXJQ
-    hash_alg: SHA256
-    hostkey: ssh-rsa
--   hash: 60:18:e9:2c:8b:40:8a:a5:06:09:98:d5:a0:fc:09:2d
-    hash_alg: MD5
-    hostkey: ssh-rsa
+[]
 
 ```
 The above YAML can generated using `ssh-audit -j 81.95.52.92 | jq .fingerprints | yq -P`
@@ -1106,7 +1095,7 @@ SSH server fingerprints for `office.workers.coop` at `81.95.52.13`:
     hostkey: ssh-rsa
 
 ```
-The above YAML can generated using `ssh-audit --skip-rate-test -j 81.95.52.13 | jq .fingerprints | yq -P`
+The above YAML can generated using `ssh-audit -j 81.95.52.13 | jq .fingerprints | yq -P`
 <!-- END 81.95.52.13 -->
 <!-- BEGIN 81.95.52.8 -->
 ## redirect.webarch.net
@@ -1516,18 +1505,7 @@ The above YAML can generated using `ssh-audit -j 81.95.52.9 | jq .fingerprints |
 ## unbound.webarch.org.uk
 SSH server fingerprints for `unbound.webarch.org.uk` at `81.95.52.7`:
 ```yml
--   hash: mDaKZExz0P9PZUZdDjEUDJH/8K4frCsnnI1kh/glltQ
-    hash_alg: SHA256
-    hostkey: ssh-ed25519
--   hash: c1:72:99:79:04:d4:35:09:c1:d8:0c:1f:4f:c0:e3:c7
-    hash_alg: MD5
-    hostkey: ssh-ed25519
--   hash: P6ifPlN9owKZgV32l3glMYBu47kOe1XxVOfJx7B/+6k
-    hash_alg: SHA256
-    hostkey: ssh-rsa
--   hash: f8:5a:a5:cb:0e:2a:10:1e:e3:a0:55:78:a5:f3:f1:68
-    hash_alg: MD5
-    hostkey: ssh-rsa
+[]
 
 ```
 The above YAML can generated using `ssh-audit -j 81.95.52.7 | jq .fingerprints | yq -P`
