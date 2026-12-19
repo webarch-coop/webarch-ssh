@@ -782,4 +782,12 @@ Host dns3 dns3.webarch.info 141.98.24.218
   HashKnownHosts no
   UserKnownHostsFile ~/.ssh/webarch-ssh/known_hosts
 # END 141.98.24.218
+# BEGIN 81.95.52.77
+Host jojobe jojobe.rat.burntout.org 81.95.52.77
+  Hostname 81.95.52.77
+  Port 22
+  CheckHostIP yes
+  HashKnownHosts no
+  UserKnownHostsFile ~/.ssh/webarch-ssh/known_hosts
+# END 81.95.52.77
 # vim: syntax=sshconfig

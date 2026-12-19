@@ -2130,3 +2130,23 @@ SSH server fingerprints for `dns3.webarch.info` at `141.98.24.218`:
 ```
 The above YAML can generated using `ssh-audit -j 141.98.24.218 | jq .fingerprints | yq -P`
 <!-- END 141.98.24.218 -->
+<!-- BEGIN 81.95.52.77 -->
+## jojobe.rat.burntout.org
+SSH server fingerprints for `jojobe.rat.burntout.org` at `81.95.52.77`:
+```yml
+-   hash: 5BHflEHMHxWfChOKtqlEfnIIiNmLVF+DR8eJ6OUVKps
+    hash_alg: SHA256
+    hostkey: ssh-ed25519
+-   hash: d9:3f:15:e5:ff:b9:97:41:53:a1:a0:aa:3b:4e:f1:58
+    hash_alg: MD5
+    hostkey: ssh-ed25519
+-   hash: q+v70n+303tPfTs2EXNYs+sMFFjJb6GtpM9slCERwfw
+    hash_alg: SHA256
+    hostkey: ssh-rsa
+-   hash: fb:96:dc:37:dc:18:a3:72:0e:72:70:07:ac:ba:bf:aa
+    hash_alg: MD5
+    hostkey: ssh-rsa
+
+```
+The above YAML can generated using `ssh-audit -j 81.95.52.77 | jq .fingerprints | yq -P`
+<!-- END 81.95.52.77 -->
